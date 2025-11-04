@@ -72,7 +72,7 @@ Sign out within the App to erase stored tokens locally.
 8. Contact
 
 For privacy-related questions, reach out to the developer:
-Email: skfrin@proton.me
-App Developer: Breaking Walls
+Email: breakingwallsnow@proton.me
+Developer: Breaking Walls
 
 (This App is not affiliated with or endorsed by Notion Labs, Inc.)
